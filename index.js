@@ -2,6 +2,8 @@ import express from 'express';
 import { Innertube } from 'youtubei.js';
 
 const app = express();
+app.get('/', (req, res) => res.send('Android v6.0.12 API is ONLINE!'));
+
 
 // Helper to generate the Legacy XML YouTube v2 expects
 const toLegacyXml = (videos) => {
