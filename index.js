@@ -24,3 +24,4 @@ app.get('/proxy', async (req, res) => {
 // Render provides the PORT automatically
 const PORT = process.env.PORT || 10000;
 app.listen(PORT, () => console.log(`Proxy running on port ${PORT}`));
+module.exports = app;
